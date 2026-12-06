@@ -1,155 +1,327 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Viraj Shivtarkar</title>
-    <link rel="stylesheet" href="assets/css/main.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viraj Shivtarkar · Data Analyst</title>
+<meta name="description" content="Viraj Shivtarkar, data analyst in Mumbai. SQL, Python, Power BI and automation work that saved 600+ hours and lifted campaign ROI by 35%.">
+<meta property="og:title" content="Viraj Shivtarkar · Data Analyst">
+<meta property="og:description" content="SQL, Python, Power BI and VBA automation. 600+ hours saved, 35% ROI lift, forecasting models for sales teams.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://viraj-shivtarkar.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2300463c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23e6f5c8' text-anchor='middle'%3EVS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, confident, numbers-first: a hiring manager should get the pitch in 10 seconds
+   IDEA   a transit route map: the career is a line, each job a station, the next stop is the reader's team
+   PICTURE the route map across the hero, stations labelled, final stop dashed in coral
+   COLOUR+TYPE deep green ground, lime-white text, coral accent; Inter Tight 700 for titles, Inter for body
+   LAYOUT finding across the top, wide route map, ruled figure row at the hero's foot; white sections below */
+:root{color-scheme:light dark;
+  --g:#00463c;--lime:#e6f5c8;--coral:#ff6f59;
+  --bg:light-dark(#ffffff,#0b1614);--ink:light-dark(#10201d,#e8efec);--mute:light-dark(#4d5f5a,#9db1ab);
+  --line:light-dark(#dbe4e1,#22332f);--card:light-dark(#f4f8f6,#12211e);--acc:light-dark(#00695a,#8fd9b6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+h3{font-size:20px}
+a{color:var(--acc)}
+p{margin:0 0 12px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.lede{color:var(--mute);max-width:62ch;font-size:17px;margin-bottom:32px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--g);color:var(--lime);border-bottom:1px solid #ffffff1a}
+nav{padding:0 max(5vw,18px)}nav .wrap{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:10px 0}
+nav .logo{font:700 18px "Inter Tight",sans-serif;color:#fff;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav .links a{color:var(--lime);text-decoration:none;font-size:15px;padding:8px 0;opacity:.85}
+nav .links a:hover{opacity:1;text-decoration:underline}
+/* hero */
+.hero{background:var(--g);color:var(--lime);padding-bottom:0}
+.hero .tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:#ffffff14;border:1px solid #ffffff26;border-radius:99px;padding:5px 14px;margin-bottom:22px}
+.hero .tag i{width:8px;height:8px;border-radius:50%;background:#9be37a;box-shadow:0 0 0 4px #9be37a33}
+.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);line-height:1.03;max-width:21ch}
+.hero .sub{font-size:clamp(17px,1.6vw,20px);max-width:58ch;margin:20px 0 28px;color:#d4e8dc}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn.pri{background:var(--coral);color:#1b0b07}
+.btn.sec{border-color:#ffffff55;color:#fff;background:transparent}
+.btn:hover{filter:brightness(1.07)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.fig{position:relative;height:250px;margin:40px 0 8px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff2e;margin-top:24px}
+.stats div{padding:22px 18px 26px 0}
+.stats div+div{padding-left:18px;border-left:1px solid #ffffff2e}
+.stats b{display:block;font:700 clamp(30px,3.6vw,44px)/1 "Inter Tight",sans-serif;color:#fff;white-space:nowrap}
+.stats span{font-size:14px;color:#c4dccf}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.about p{font-size:17px}
+.facts{background:var(--card);border-radius:14px;padding:22px 24px;margin:0}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts div:last-child{border:0}
+.facts dt{color:var(--mute)}.facts dd{margin:0;font-weight:600;text-align:right}
+/* experience */
+.alt{background:var(--card)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:4px;border-radius:2px;background:var(--acc);opacity:.35}
+.job{position:relative;padding:0 0 40px 48px}
+.job:last-child{padding-bottom:0}
+.job:before{content:"";position:absolute;left:3px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--acc)}
+.job .when{font-size:14px;color:var(--mute);white-space:nowrap}
+.job h3{margin:2px 0 2px}
+.job .co{font-weight:600;color:var(--acc);margin-bottom:12px}
+.job ul{margin:0;padding-left:18px;max-width:78ch}
+.job li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding:0;list-style:none}
+.chips li{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.hl{font-weight:700;color:var(--ink);background:linear-gradient(transparent 60%,light-dark(#e6f5c8,#1f4d3c) 60%)}
+/* case studies */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.case{border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;background:var(--bg)}
+.case .k{font:700 clamp(36px,4vw,48px)/1 "Inter Tight",sans-serif;color:var(--acc)}
+.case .kl{font-size:14px;color:var(--mute);margin:4px 0 16px}
+.case h3{margin-bottom:14px}
+.case dl{margin:0;display:grid;gap:10px}
+.case dt{font-size:13px;font-weight:600;color:var(--mute)}
+.case dd{margin:0;font-size:15px}
+.case .chips{margin-top:auto;padding-top:18px}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sk{background:var(--bg);border-radius:14px;padding:22px;border:1px solid var(--line)}
+.sk h3{font-size:17px;margin-bottom:10px}
+/* creds */
+.creds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.cred{border-top:3px solid var(--acc);padding-top:16px}
+.cred b{display:block;font-size:17px;margin-bottom:4px}
+.cred span{color:var(--mute);font-size:15px}
+.more{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.more a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-size:15px}
+.more a:hover{border-color:var(--acc)}
+/* contact */
+.contact{background:var(--g);color:var(--lime)}
+.contact h2{color:#fff}
+.contact p{max-width:56ch;font-size:17px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:24px 0}
+.mail code{font:600 clamp(18px,2.4vw,24px) "Inter Tight",sans-serif;color:#fff}
+#copied{font-size:14px;min-height:1.4em}
+footer{background:#002e27;color:#9fc2b5;font-size:14px;padding:22px max(5vw,18px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:#cfe8dc}
+@media(max-width:900px){.about,.cases{grid-template-columns:minmax(0,1fr)}.skills,.creds{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){padding-left:0;border-left:0}.stats div:nth-child(n+3){border-top:1px solid #ffffff2e}}
+@media(max-width:600px){nav .links{display:none}.skills,.creds{grid-template-columns:minmax(0,1fr)}.fig{height:430px}.stats div{padding:18px 10px 20px 0}.stats div+div{padding-left:10px}.case{padding:20px}}
+@media(prefers-reduced-motion:no-preference){.route{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.6s ease-out .2s forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+</style>
 </head>
-<body class="is-preload">
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="logo" href="#top">Viraj Shivtarkar</a>
+  <div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Case studies</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <a class="btn pri" style="min-height:40px;padding:0 16px;font-size:15px" href="#contact">Hire me</a>
+</div></nav>
 
-    <!-- Header -->
-    <header id="header">
-        <div class="inner">
-            <a href="#" class="image avatar"><img src="images/viraj.jpg" alt="Viraj Shivtarkar"></a>
-            <h1>
-                <strong>Viraj Shivtarkar</strong>
-                <p>Analyst skilled in <span class="auto-type"></span></p>
-            </h1>
-            <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-            <script>
-                new Typed(".auto-type", {
-                    strings: ["Excel", "Python", "SQL", "Tableau"],
-                    typeSpeed: 150,
-                    backSpeed: 150,
-                    loop: true
-                });
-            </script>
-        </div>
-    </header>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="tag"><i></i>Open to Data Analyst roles · Mumbai</div>
+  <h1>I turn messy operational data into decisions and hours saved.</h1>
+  <p class="sub">Data analyst with nearly four years across insurance, e-commerce, fintech and B2B sales. I build the SQL models, Power BI dashboards and Python/VBA automations that let teams stop copying spreadsheets and start acting on numbers.</p>
+  <div class="cta">
+    <a class="btn pri" href="#contact">Get in touch</a>
+    <a class="btn sec" href="Documents/Viraj_Shivtarkar_Resume_2026.pdf">Download resume</a>
+    <a class="btn sec" href="#work">See case studies</a>
+  </div>
+  <div class="fig" role="img" aria-label="Career route: Mahagram Payment 2020, MMS Systems 2022, Virtail 2022, InsurePro 2.0 2023, VGlobal 2024 to 2026, next stop your team"><svg id="map"></svg></div>
+  <div class="stats">
+    <div><b>600+</b><span>hours of manual work automated away</span></div>
+    <div><b>45%</b><span>less manual processing at InsurePro</span></div>
+    <div><b>35%</b><span>ROI lift on $200K+ monthly ad spend</span></div>
+    <div><b>20+</b><span>automation tools shipped in Python and VBA</span></div>
+  </div>
+</div></header>
 
-    <!-- Main -->
-    <div id="main">
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2>Analyst who builds the pipeline, not just the chart</h2>
+    <p>I started in business analysis, gathering requirements and standardising processes at a payments company. A Master's in Management Studies (Systems), where I finished first in my IT batch, pushed me deeper into data.</p>
+    <p>Since then I have moved between the analysis and the plumbing. At InsurePro 2.0 I was promoted from MIS Executive to Automation Engineer Analyst after shipping 20+ automations that saved 600+ hours, and I was twice named Best Performer of the Month. At VGlobal I designed the data models behind buyer-cycle forecasting, helping sales teams prioritise high-value customers about 20% better.</p>
+    <p>I care about work that survives me: documented logic, validation and exception handling, SOPs, and code that someone else can maintain.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Based in</dt><dd>Mumbai, India</dd></div>
+    <div><dt>Experience</dt><dd>~4 years, 4 companies</dd></div>
+    <div><dt>Core stack</dt><dd>SQL · Python · Power BI · Excel/VBA</dd></div>
+    <div><dt>Domains</dt><dd>Insurance · E-commerce · Sales · Fintech</dd></div>
+    <div><dt>Education</dt><dd>MMS (Systems), 1st rank</dd></div>
+    <div><dt>Certified</dt><dd>Google Data Analytics</dd></div>
+  </dl>
+</div></section>
 
-        <!-- One -->
-        <section id="one">
-            <header class="major">
-                <h2>Who am I?</h2>
-            </header>
-            <p>I'm Viraj Shivtarkar, an Analyst with a passion for data and automation. With a Master's in Management Studies and experience at Automation Technology. I excel in Python, SQL, Advanced Excel, and Power BI. I specialize in optimizing workflows and developing custom data solutions to drive efficiency and accuracy. Enthusiastic about continuous learning and innovation, I aim to turn data into actionable insights for strategic decision-making.</p>
-            <ul class="actions">
-                <li><a href="https://www.linkedin.com/in/viraj-shivtarkar/" class="button">Learn More</a></li>
-            </ul>
-        </section>
+<section class="band alt" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">Each role, with the outcome it produced.</p>
+  <ol class="tl">
+    <li class="job">
+      <div class="when">Oct 2024 – Jul 2026 · Mumbai</div>
+      <h3>Data Analyst</h3><div class="co">VGlobal</div>
+      <ul>
+        <li>Designed data models and query logic for buyer-cycle forecasting, driving a <span class="hl">~20% increase</span> in high-value customer prioritisation for sales teams.</li>
+        <li>Engineered automated weekly, monthly and yearly reporting in Python and Google Apps Script, cutting manual effort by <span class="hl">~30%</span>.</li>
+        <li>Designed and maintained centralised databases that made data easier to access and support for analytics and reporting.</li>
+        <li>Built interactive dashboards for operational and executive teams.</li>
+      </ul>
+      <ul class="chips"><li>SQL</li><li>Python</li><li>Google Apps Script</li><li>Forecasting</li><li>Dashboards</li></ul>
+    </li>
+    <li class="job">
+      <div class="when">Feb 2023 – May 2024 · Mumbai</div>
+      <h3>Automation Engineer Analyst <span style="font-weight:500;font-size:15px;color:var(--mute)">(promoted from MIS Executive)</span></h3><div class="co">InsurePro 2.0</div>
+      <ul>
+        <li>Designed and built <span class="hl">20+ automation solutions</span> in VBA and Python, reducing manual processing by <span class="hl">45%</span> and saving <span class="hl">600+ hours</span>.</li>
+        <li>Delivered weekly business reports by consolidating and validating data from multiple operational systems under documented SOPs.</li>
+        <li>Built KPI dashboards in Power BI and optimised international data pipelines with advanced SQL, improving data quality and processing speed for underwriting teams.</li>
+        <li>Automated internal workflows with Power Automate to remove manual handoffs; raised documentation standards through Scrum ceremonies and peer code review.</li>
+      </ul>
+      <ul class="chips"><li>VBA</li><li>Python</li><li>Power BI</li><li>Advanced SQL</li><li>Power Automate</li><li>Agile/Scrum</li></ul>
+    </li>
+    <li class="job">
+      <div class="when">Aug 2022 – Oct 2022 · Mumbai</div>
+      <h3>Data Science Trainee</h3><div class="co">Virtail (skincare e-commerce)</div>
+      <ul>
+        <li>Built real-time executive dashboards tracking CAC, LTV, ROAS, CTR and CPC across <span class="hl">10+ campaigns</span> in SQL and Power BI.</li>
+        <li>Improved ROI by <span class="hl">35%</span> on <span class="hl">$200K+</span> monthly spend through structured A/B testing.</li>
+        <li>Supported demand planning by monitoring Amazon inventory and flagging replenishment needs to reduce stock-out risk.</li>
+      </ul>
+      <ul class="chips"><li>SQL</li><li>Power BI</li><li>A/B testing</li><li>Marketing analytics</li></ul>
+    </li>
+    <li class="job">
+      <div class="when">Aug 2020 – Feb 2021 · Mumbai</div>
+      <h3>Business Analyst</h3><div class="co">Mahagram Payment Pvt. Ltd.</div>
+      <ul>
+        <li>Gathered and documented requirements from multiple stakeholders and worked with cross-functional teams to standardise processes and improve platform functionality.</li>
+      </ul>
+      <ul class="chips"><li>Requirements gathering</li><li>Process design</li></ul>
+    </li>
+  </ol>
+</div></section>
 
-        <!-- Two -->
-        <section id="two">
-            <h2>Recent Work</h2>
-            <div class="row">
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/Market_Basket_Analysis.ipynb" class="image fit thumb"><img src="images/Market_Basket_Analysis.jpg" alt="Market Analysis"></a>
-                    <h3>Market Basket Analysis</h3>
-                    <p>Data cleaning, preprocessing, and association rule mining on transactional data using the Apriori algorithm. </p>
-                </article>
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/DataCleaning_SQL.sql" class="image fit thumb"><img src="images/Data cleaning .jpg" alt="Data Cleaning in SQL"></a>
-                    <h3>Data Cleaning in SQL</h3>
-                    <p>Cleaning Housing Data using SQL Server</p>
-                </article>
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/CovidSqlProject.sql" class="image fit thumb"><img src="images/MyApril6.jpg" alt="Data Exploration using SQL"></a>
-                    <h3>Data Exploration using SQL</h3>
-                    <p>Exploring Covid-19 Data using MySQL</p>
-                </article>
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/Excel%20Project%20Dataset.xlsx" class="image fit thumb"><img src="images/Excel.jpg" alt="Project Excel"></a>
-                    <h3>Project Excel</h3>
-                    <p>Analyzing Data using Excel</p>
-                </article>
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://public.tableau.com/views/AirbnbProject_16590009629790/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link" class="image fit thumb"><img src="images/Analys.jpg" alt="Data visualization on Tableau"></a>
-                    <h3>Data Visualization on Tableau</h3>
-                    <p>Visualizing data using Airbnb data</p>
-                </article>
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/Movie%20Correlation%20Project.ipynb" class="image fit thumb"><img src="images/Programming.jpg" alt="Python Project"></a>
-                    <h3>Python Project</h3>
-                    <p>Movie Correlation Project using Python</p>
-                </article>
-                <article class="col-6 col-12-xsmall work-item">
-                    <a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/WebScraping.py" class="image fit thumb"><img src="images/Code.jpg" alt="Web Scraping Project"></a>
-                    <h3>Web Scraping Project</h3>
-                    <p>Scraping IMDb website to get top 250 high rating Indian movies using Python</p>
-                </article>
-            </div>
-            <ul class="actions">
-                <li><a href="https://github.com/Viraj-shivtarkar/PortfolioProject" class="button">Full Portfolio</a></li>
-            </ul>
-        </section>
+<section class="band" id="work"><div class="wrap">
+  <h2>Case studies</h2>
+  <p class="lede">Problem, approach, tools and result for the work I am proudest of.</p>
+  <div class="cases" id="cases"></div>
+  <p class="note">Results are from my resume. The "problem" lines are my summary of the context and can be refined with more detail.</p>
+</div></section>
 
-        <!-- Three -->
-        <section id="three">
-            <h2>Get In Touch</h2>
-            <p>I’m interested in new opportunities – especially projects. However, if you have other requests or questions, don’t hesitate to use the form.</p>
-            <div class="row">
-                <div class="col-8 col-12-small">
-                    <form action="https://formsubmit.co/virajshiv14@gmail.com" method="post">
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="hidden" name="_next" value="https://viraj-shivtarkar.github.io/Thank%20You">
-                        <div class="row gtr-uniform gtr-50">
-                            <div class="col-6 col-12-xsmall">
-                                <input type="text" name="name" id="name" placeholder="Name" required>
-                            </div>
-                            <div class="col-6 col-12-xsmall">
-                                <input type="email" name="email" id="email" placeholder="Email" required>
-                            </div>
-                            <div class="col-12">
-                                <textarea name="message" id="message" placeholder="Message" rows="4" required></textarea>
-                            </div>
-                            <div class="col-12">
-                                <ul class="actions">
-                                    <li><input type="submit" value="Send Message"></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-                <div class="col-4 col-12-small">
-                    <ul class="labeled-icons">
-                        <li>
-                            <h3 class="icon solid fa-file-alt"><span class="label">Resume</span></h3>
-                            <a href="Documents/Viraj Shivtarkar Resume _Data_Analyst.pdf" download>Download Resume</a>
-                        </li>
-                        <li>
-                            <h3 class="icon solid fa-mobile-alt"><span class="label">Phone</span></h3>
-                            +91-7506008942
-                        </li>
-                        <li>
-                            <h3 class="icon solid fa-envelope"><span class="label">Email</span></h3>
-                            <a href="mailto:Virajshiv14@gmail.com">Virajshiv14@gmail.com</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-    </div>
+<section class="band alt" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="lede">Grouped by what they help me deliver.</p>
+  <div class="skills" id="sk"></div>
+</div></section>
 
-    <!-- Footer -->
-    <footer id="footer">
-        <div class="inner">
-            <ul class="icons">
-                <li><a href="https://www.linkedin.com/in/viraj-shivtarkar/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-                <li><a href="https://github.com/Viraj-shivtarkar" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-                <li><a href="https://www.instagram.com/viraj.shivtarkar/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-            </ul>
-        </div>
-    </footer>
+<section class="band" id="creds"><div class="wrap">
+  <h2>Recognition and education</h2>
+  <div class="creds">
+    <div class="cred"><b>2× I-Star Award</b><span>Best Performer of the Month, InsurePro 2.0, 2023</span></div>
+    <div class="cred"><b>Google Data Analytics Professional Certificate</b><span>Google, 2022</span></div>
+    <div class="cred"><b>MMS, Systems · 1st rank in IT batch</b><span>Master's in Management Studies, Mumbai, 2022 · CGPI 8.67</span></div>
+    <div class="cred"><b>B.Sc. Information Technology</b><span>Mumbai, 2019</span></div>
+  </div>
+  <h3 style="margin-top:44px">Earlier practice projects</h3>
+  <ul class="more">
+    <li><a href="https://public.tableau.com/views/AirbnbProject_16590009629790/Dashboard1">Airbnb dashboard (Tableau)</a></li>
+    <li><a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/CovidSqlProject.sql">COVID data exploration (SQL)</a></li>
+    <li><a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/DataCleaning_SQL.sql">Data cleaning (SQL)</a></li>
+    <li><a href="https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/Movie%20Correlation%20Project.ipynb">Movie correlation (Python)</a></li>
+    <li><a href="https://github.com/Viraj-shivtarkar/PortfolioProject">All code on GitHub</a></li>
+  </ul>
+</div></section>
 
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's talk about your data</h2>
+  <p>I am looking for a Data Analyst or Analytics Automation role where reporting is slow, data is scattered, or a team needs numbers it can trust. Email is the fastest way to reach me.</p>
+  <div class="mail"><code id="em">virajshiv14@gmail.com</code><button class="btn pri" id="cp" type="button">Copy email</button><span id="copied" aria-live="polite"></span></div>
+  <div class="cta">
+    <a class="btn sec" href="mailto:virajshiv14@gmail.com">Send email</a>
+    <a class="btn sec" href="https://www.linkedin.com/in/viraj-shivtarkar/">LinkedIn</a>
+    <a class="btn sec" href="https://github.com/Viraj-shivtarkar">GitHub</a>
+    <a class="btn sec" href="Documents/Viraj_Shivtarkar_Resume_2026.pdf">Resume (PDF)</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Viraj Shivtarkar · Mumbai</span><span><a href="#top">Back to top</a></span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cases=[
+ {k:'~20%',kl:'better high-value customer prioritisation',t:'Buyer-cycle forecasting for sales',at:'VGlobal',
+  p:'Sales teams lacked a reliable way to tell which customers were close to buying again.',
+  a:'Designed the data model and query logic for buyer-cycle forecasting, fed from centralised databases I built and maintained, surfaced in dashboards.',
+  r:'About 20% increase in high-value customer prioritisation for sales teams.',tools:['SQL','Data modelling','Forecasting','Dashboards']},
+ {k:'600+ hrs',kl:'saved, 45% less manual processing',t:'Automation suite for insurance operations',at:'InsurePro 2.0',
+  p:'Underwriting and MIS teams spent hours each week consolidating and validating data by hand across systems.',
+  a:'Built 20+ structured, maintainable automations in VBA and Python, Power Automate workflows to remove handoffs, and SQL pipeline optimisations, with SOPs and peer code review.',
+  r:'45% less manual processing and 600+ hours saved; led to promotion and two Best Performer awards.',tools:['VBA','Python','Power Automate','SQL','Power BI']},
+ {k:'+35%',kl:'ROI on $200K+ monthly spend',t:'Campaign performance and A/B testing',at:'Virtail',
+  p:'A skincare e-commerce brand needed to know which of its 10+ campaigns were earning their spend.',
+  a:'Built real-time executive dashboards for CAC, LTV, ROAS, CTR and CPC, with validation routines, and ran structured A/B tests.',
+  r:'35% ROI improvement on more than $200K of monthly ad spend.',tools:['SQL','Power BI','A/B testing']},
+ {k:'~30%',kl:'less manual reporting effort',t:'Self-running weekly, monthly and yearly reports',at:'VGlobal',
+  p:'Recurring reports were assembled by hand every cycle.',
+  a:'Engineered automated reporting workflows in Python and Google Apps Script.',
+  r:'About 30% reduction in manual effort.',tools:['Python','Google Apps Script']},
+ {k:'Apriori',kl:'product-affinity model',t:'Customer journey optimisation',at:'Personal project',
+  p:'Which products are bought together, and how should cross-sell be ordered?',
+  a:'Built an Apriori-based model on transactional data to find product affinities and optimise cross-sell logic.',
+  r:'Affinity rules that can drive cross-sell recommendations.',tools:['Python','SQL'],href:'https://github.com/Viraj-shivtarkar/PortfolioProject/blob/main/Market_Basket_Analysis.ipynb'},
+ {k:'Funnel',kl:'lead-stage tracking, automated',t:'Automated lead funnel reporting',at:'Personal project',
+  p:'Lead drop-offs were invisible until someone rebuilt the funnel by hand.',
+  a:'Built an automated tracker in Excel, VBA and Apps Script with structured exception handling for lead-stage transitions.',
+  r:'Drop-offs between stages are monitored without manual work.',tools:['Excel','VBA','Apps Script']}
+];
+document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case">
+ <div class="k">${esc(c.k)}</div><div class="kl">${esc(c.kl)}</div>
+ <h3>${esc(c.t)} <span style="font:500 14px Inter,sans-serif;color:var(--mute)">· ${esc(c.at)}</span></h3>
+ <dl><div><dt>Problem</dt><dd>${esc(c.p)}</dd></div><div><dt>Approach</dt><dd>${esc(c.a)}</dd></div><div><dt>Result</dt><dd>${esc(c.r)}${c.href?` <a href="${esc(c.href)}">View code</a>`:''}</dd></div></dl>
+ <ul class="chips">${c.tools.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></article>`).join('');
+
+const sk=[
+ ['Data and querying',['SQL (query development, transformation)','Advanced Excel (structured models, large data)','Data validation and exception handling','Centralised database design']],
+ ['Automation',['Macro/VBA development','Python scripting','Power Automate','Power Apps','Google Apps Script','Workflow automation']],
+ ['Analytics and BI',['Power BI','Looker Studio','KPI dashboards','Forecasting models','A/B testing','Reconciliation and reporting']],
+ ['Business and process',['Requirements gathering','Finance and business operations','Process controls and auditability','Technical documentation and SOPs']],
+ ['Ways of working',['Agile / Scrum','Peer code review','Stakeholder communication','Automation solution design']],
+ ['Domains',['Insurance underwriting','E-commerce marketing','B2B sales','Payments']]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div class="sk"><h3>${esc(h)}</h3><ul class="chips" style="margin:0">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+const stops=[['2020','Mahagram Payment','Business Analyst'],['2022','MMS, Systems','1st rank, IT batch'],['2022','Virtail','Data Science Trainee'],['2023','InsurePro 2.0','MIS → Automation Analyst'],['2024–26','VGlobal','Data Analyst'],['Next','Your team','Data Analyst']];
+const s=document.getElementById('map');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight;if(!W)return;const v=W<560,n=stops.length;let o='';
+ const pts=stops.map((_,i)=>v?[26,24+i*(H-48)/(n-1)]:[30+i*(W-60)/(n-1),H/2]);
+ const main=pts.slice(0,n-1).map((p,i)=>(i?'L':'M')+p[0]+' '+p[1]).join(' ');
+ const len=v?(H-48)*(n-2)/(n-1):(W-60)*(n-2)/(n-1);
+ o+=`<path d="${main}" stroke="#e6f5c8" stroke-width="8" stroke-linecap="round" fill="none" class="route" style="--len:${len}"/>`;
+ const a=pts[n-2],b=pts[n-1];
+ o+=`<path d="M${a[0]} ${a[1]} L${b[0]} ${b[1]}" stroke="#ff6f59" stroke-width="8" stroke-dasharray="4 14" stroke-linecap="round" fill="none"/>`;
+ pts.forEach((p,i)=>{const last=i==n-1,[y,c,r]=stops[i];
+  o+=`<circle cx="${p[0]}" cy="${p[1]}" r="${last?13:11}" fill="${last?'#ff6f59':'#00463c'}" stroke="${last?'#ffd3cb':'#e6f5c8'}" stroke-width="5"/>`;
+  if(v){o+=`<text x="${p[0]+28}" y="${p[1]-4}" fill="#fff" font-family="Inter Tight,sans-serif" font-weight="700" font-size="17">${esc(c)}</text><text x="${p[0]+28}" y="${p[1]+16}" fill="#c4dccf" font-size="13" font-family="Inter,sans-serif">${esc(y)} · ${esc(r)}</text>`}
+  else{const up=i%2==0,ty=up?p[1]-82:p[1]+44,anc=i==0?'start':last?'end':'middle',dx=i==0?-18:last?18:0;
+   o+=`<line x1="${p[0]}" y1="${up?p[1]-18:p[1]+18}" x2="${p[0]}" y2="${up?p[1]-30:p[1]+30}" stroke="#ffffff55" stroke-width="2"/>`;
+   o+=`<text text-anchor="${anc}" x="${p[0]+dx}" y="${ty}" fill="${last?'#ff9e8f':'#9be37a'}" font-family="Inter,sans-serif" font-weight="600" font-size="13">${esc(y)}</text><text text-anchor="${anc}" x="${p[0]+dx}" y="${ty+21}" fill="#fff" font-family="Inter Tight,sans-serif" font-weight="700" font-size="${W<900?15:18}">${esc(c)}</text><text text-anchor="${anc}" x="${p[0]+dx}" y="${ty+40}" fill="#c4dccf" font-family="Inter,sans-serif" font-size="13">${esc(r)}</text>`}
+ });s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+document.getElementById('cp').addEventListener('click',async()=>{const m=document.getElementById('copied');
+ try{await navigator.clipboard.writeText('virajshiv14@gmail.com');m.textContent='Copied'}catch(e){m.textContent='Select the address above to copy it'}});
+}
+</script>
 </body>
 </html>
