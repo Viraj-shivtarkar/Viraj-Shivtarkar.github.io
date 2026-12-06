@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viraj-shivtarkar.github.io/sitemap.xml
